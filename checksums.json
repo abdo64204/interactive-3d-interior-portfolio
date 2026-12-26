@@ -1,0 +1,74 @@
+{
+ "models/exterior.glb": {
+  "sha256": "28e2af82cb87f50b5afb963c254dae93088008eb7cef362adbc803de1899817e",
+  "bytes": 3243892
+ },
+ "models/floor1.glb": {
+  "sha256": "b58b65f3c1a03338f2d4712538dbc4edbe6f799191f613581cb2336e8cdd4a88",
+  "bytes": 4248008
+ },
+ "models/floor2.glb": {
+  "sha256": "d20d7ea7f1a8c180851e56b1a45920716f27ae6c0bc5ea2efd0b59fe95b37127",
+  "bytes": 3672828
+ },
+ "models/floor3.glb": {
+  "sha256": "e2132ae81d7e3f2b69680c03478fefac7fd63a2e56dee75f1dbd5d74312213c0",
+  "bytes": 2208952
+ },
+ "models/floor4.glb": {
+  "sha256": "b89a1147de27567e25eebcb11f5474b73aca803ecf3d280cf9a9fb92fc503395",
+  "bytes": 2524376
+ },
+ "models/floor5.glb": {
+  "sha256": "39f60a6b3d9ae1bda779ac45176de8517c8661cac7bb0979157b18ea65eb03f5",
+  "bytes": 3338780
+ },
+ "models/ground.glb": {
+  "sha256": "d1e3514509449dbea38413a13230f14028a6bf43bd4fa2cc5ffdae33d64e7c5d",
+  "bytes": 1825844
+ },
+ "models/roof.glb": {
+  "sha256": "72fcc9eb6a69a0348f67e781b930f9c1d94b68f9620a49bd22a16a20dcd7c722",
+  "bytes": 4863480
+ },
+ "images/01-exterior-day.webp": {
+  "sha256": "4a01671517d33f30b08c6a140781c7ed7af384d5b5180b179a04c2433c7cebf1",
+  "bytes": 66036
+ },
+ "images/02-exterior-night.webp": {
+  "sha256": "f187e654b1b91754184488c237b22c06b5b10a8ffab1ef54a3c88e98310265a6",
+  "bytes": 31772
+ },
+ "images/03-dollhouse-cutaway.webp": {
+  "sha256": "38b6494efcee7765669584ee117a239e384bdeeaccb0836b1b0ef7248dcf2f06",
+  "bytes": 73510
+ },
+ "images/04-ground-booths.webp": {
+  "sha256": "d71eac707767bd054c35d19e5b4f49bf503df5aa6a9c5c80cd4304faccad60d6",
+  "bytes": 34668
+ },
+ "images/05-floor1-beige-apartment.webp": {
+  "sha256": "b41f20d328e865fae28b32a7fc19b91e17cd22773139357115c79f3fe0ee9adc",
+  "bytes": 27736
+ },
+ "images/06-floor2-sage-villa-reception.webp": {
+  "sha256": "f6e37d43a83c4db01d5796245042875f2e2c62d561174816e8c75f985e0b8d2b",
+  "bytes": 32298
+ },
+ "images/07-floor3-sculptural-duplex.webp": {
+  "sha256": "e119db8f9cf3e8f01b723304a32a1a683138724fa4b38029a44bc5e5a81ec284",
+  "bytes": 25494
+ },
+ "images/08-floor4-calm-master.webp": {
+  "sha256": "12627787495bb9dace350176f4bb697b64a27e3f46519929bb695159c4d106e4",
+  "bytes": 29554
+ },
+ "images/09-floor5-dark-master.webp": {
+  "sha256": "b9dd9affd417ff71de5bfcbdcfa3e689836ec2150a1a6bc0a842d9423f1bfbd7",
+  "bytes": 22956
+ },
+ "images/10-roof-terrace.webp": {
+  "sha256": "fd21858b7b051c1f54d2cac8de9ce75f4c11ef9cc58dc6b47ac08d6af47e98d8",
+  "bytes": 40400
+ }
+}
