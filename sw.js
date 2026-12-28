@@ -1,6 +1,6 @@
 // كاش خفيف: هيكل الموقع والصور فقط. الموديلات 3D من الشبكة دائمًا حتى لا تثقل الذاكرة.
-const CACHE = 'youmna-shell-v1';
-const SHELL = ['./', 'index.html', 'data.js', 'manifest.webmanifest',
+const CACHE = 'youmna-shell-v5';
+const SHELL = ['./', 'index.html', 'data.js', 'tour.js', 'furniture.js', 'manifest.webmanifest',
   'images/01-exterior-day.webp', 'images/03-dollhouse-cutaway.webp'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

@@ -27,6 +27,10 @@
   "sha256": "d1e3514509449dbea38413a13230f14028a6bf43bd4fa2cc5ffdae33d64e7c5d",
   "bytes": 1825844
  },
+ "models/living-baked.glb": {
+  "sha256": "9e988c57399b29f7ab75a6488a86fb2e496ee9630372c4aa9184f6516483f8c4",
+  "bytes": 7937244
+ },
  "models/roof.glb": {
   "sha256": "72fcc9eb6a69a0348f67e781b930f9c1d94b68f9620a49bd22a16a20dcd7c722",
   "bytes": 4863480
@@ -70,5 +74,77 @@
  "images/10-roof-terrace.webp": {
   "sha256": "fd21858b7b051c1f54d2cac8de9ce75f4c11ef9cc58dc6b47ac08d6af47e98d8",
   "bytes": 40400
+ },
+ "textures/baked/living-lightmap-0.webp": {
+  "sha256": "6b08bc705ef631852fe173fb18a91c231e9bd5cf26600ec9bf84bc264f5ce144",
+  "bytes": 103376
+ },
+ "textures/baked/living-lightmap-1.webp": {
+  "sha256": "99f1b654236027a1bb37a2371615a785652b1ba1382db7c8efef7277b5f92b00",
+  "bytes": 91756
+ },
+ "textures/baked/living-lightmap-2.webp": {
+  "sha256": "ffc10ae0f462b1ae92edf2e6202b41d34cec59dca5a9f8e579d3eafce510ccab",
+  "bytes": 106846
+ },
+ "textures/baked/living-lightmap-3.webp": {
+  "sha256": "398bb58aea20c28255d9780f380b2d6610be74faeb19ec3a4ecbcdc544362181",
+  "bytes": 54682
+ },
+ "textures/fabric-diff.jpg": {
+  "sha256": "a6fe8d19bfb6d54351b9d6c25fb4b11e205d105a17b622776fe986e2533afc2e",
+  "bytes": 132130
+ },
+ "textures/fabric-nor.jpg": {
+  "sha256": "6af923db46b6c820098faf7cd0f2fd8cca332b0fc4c9072f04df362e8b3171af",
+  "bytes": 103045
+ },
+ "textures/floorwood-diff.jpg": {
+  "sha256": "fae6c52cca4b1720a00462906a84046319aeea9fb28b861ccf56666720df2699",
+  "bytes": 119163
+ },
+ "textures/floorwood-nor.jpg": {
+  "sha256": "4f23f25cb67f2e99a55e332f620ec13f140acf41996fdb989927f0963b4b8426",
+  "bytes": 35279
+ },
+ "textures/linen-diff.jpg": {
+  "sha256": "8851f2bb9e329c6eaf0651464e323f44dd6d76b52cd7fc533994f381b50767e8",
+  "bytes": 167645
+ },
+ "textures/linen-nor.jpg": {
+  "sha256": "12674422b1362651834b0920ce71b102a90317c6682adda5cbee1fa8ba68e671",
+  "bytes": 163665
+ },
+ "textures/oak-diff.jpg": {
+  "sha256": "1b8a2b583eab914c622dd0499a58ec7249661b0b8035a031d2c91a4c942108bf",
+  "bytes": 112039
+ },
+ "textures/oak-nor.jpg": {
+  "sha256": "23b11bdfbcbff820f34ab686ace5a4dc7c9962d53dc2b73eb49568e551d55783",
+  "bytes": 30904
+ },
+ "textures/plaster-diff.jpg": {
+  "sha256": "d033676b39e7c98e1a03692974c2040675176ff9e510031178e8025a64ad58d1",
+  "bytes": 6022
+ },
+ "textures/plaster-nor.jpg": {
+  "sha256": "1753d9093bb1a059ce379b44ca52f7db6e66b4b9c2eb695e7d42e0155e7a75fc",
+  "bytes": 74253
+ },
+ "textures/stone-diff.jpg": {
+  "sha256": "5cf124402ff9350f85c92e76989157d62e36f27e9c7f162adb17cb83b9cd60ba",
+  "bytes": 71604
+ },
+ "textures/stone-nor.jpg": {
+  "sha256": "7cd73bd22c01ca198f1a05d98b8530f73ddf33194e548e2301a8a7223bbb1ead",
+  "bytes": 10892
+ },
+ "textures/walnut-diff.jpg": {
+  "sha256": "188c3dabdc865186bf8d5e2791703725026468c5cde6bb7e71d505fc8a9bc89c",
+  "bytes": 71089
+ },
+ "textures/walnut-nor.jpg": {
+  "sha256": "749b61c17f563ce499d40ab4c76eb8fa2025f4ee7f31a1d10c41fb3f01248ea4",
+  "bytes": 33427
  }
 }
